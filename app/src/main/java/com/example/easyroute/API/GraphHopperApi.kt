@@ -1,4 +1,4 @@
-package com.example.easyroute.data
+package com.example.easyroute.API
 
 import retrofit2.http.GET
 import retrofit2.http.Query

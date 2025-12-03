@@ -1,4 +1,4 @@
-package com.example.easyroute.data
+package com.example.easyroute.API
 
 import com.squareup.moshi.Moshi
 import okhttp3.OkHttpClient

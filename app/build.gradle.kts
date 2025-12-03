@@ -1,8 +1,11 @@
+
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.compose)
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.kapt")   // ✅ THIS ENABLES kapt
 }
+
+
 
 android {
     namespace = "com.example.easyroute"
@@ -56,6 +59,19 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+
+    // Room components
+    implementation("androidx.room:room-runtime:2.8.4")
+
+    // Room with Kotlin coroutines
+    implementation("androidx.room:room-ktx:2.8.4")
+
+    //Coroutines
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+
+    // Kotlin KAPT for Room
+    add("kapt", "androidx.room:room-compiler:2.0.21")
 
     // OSM Map
     implementation("org.osmdroid:osmdroid-android:6.1.10")
